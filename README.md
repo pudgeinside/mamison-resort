@@ -1,0 +1,1 @@
+# mamison-resort

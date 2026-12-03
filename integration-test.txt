@@ -1,0 +1,3 @@
+Test commit for Mamison Resort project.
+
+This file verifies GitHub integration with YouTrack.
